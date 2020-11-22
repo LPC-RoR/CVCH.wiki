@@ -59,5 +59,3 @@ Hablamos entonces de un proyecto de 3 meses de duración, que podría tener una 
 1. Dominio de internet: debe ser comprado por quien corresponda en nic.cl, recordar que los dominios tienen dueños!
 1. El valor del proyecto es de $ 3.000.000.- Un millón por etapa. Las semanas adicionales se cobrarán en proporción al mes SOLO si utilizan para incorporar funcionalidades nuevas no consideradas en esta propuesta aprobadas por ustedes.
 1. Recomiendo considerar gastos para promover el lanzamiento del proyecto en sus distintas etapas. Los montos y la pertinencia de este es completamente de ustedes pero en términos técnicos es importante recibir usuarios en las primeras semanas de uso para poder evaluar aspectos de carga y detectar los errores que burlaron todas nuestras pruebas.
-
-1. Toda plataforma necesita
