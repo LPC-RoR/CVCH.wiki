@@ -54,15 +54,33 @@ Las aplicaciones exitosas son las que se usan activamente. Y esto se logra sólo
 
 ### Etapas del Proyecto
 
+Proponemos realizar el proyecto en tres etapas: cada una de ellas de un mes de duración, dejando una semana adicional para la solución de problemas que requirieran especial atención pudiendo llegar a un plazo máximo de tres meses y tres semanas. El detalle de las etapas es el siguiente:
 
+### Primera Etapa : Repositorio público disponible con la colección completa en línea
+
+Hitos de la etapa
+
+1. Disponibilidad de un servidor de datos par alojar el repositorio referenciado a través de un dominio específico.
+1. Cargar la colección de Citas actual a una base de datos mediante un proceso de carga automática.
+1. Desarrollar una primera versión de la plataforma que despliegue la colección de citas en internet.
+
+### Segunda Etapa : Administración de la plataforma
+
+Hitos de la etapa
+
+1. Habilitar el registro de usuarios de administración 
+1. Habilitar el ambiente y funcionalidades necesarios para la administración de la plataforma, específicamente los procesos de carga y la mediación para recibir contribuciones externas de citas, además de la administración de usuarios.
+
+### Tercera Etapa : Herramienta para el usuario y equipos de trabajo
+
+1. Habilitar el registro de usuarios externos.
+1. Habilitar la creación de listas de citas personalizadas.
+1. Habilitar la constitución de grupos de trabajo.
+1. Habilitar la creación de listas públicas construidas por equipos de trabajo.
 
 ### Plazos
 
-El objetivo del proyecto en términos de plazo es terminar este año 2020, en forma extraordinaria considerar un plazo dentro del próximo enero. EL proyecto que proponemos es imposible de realizar bien en ese plazo. Pero me parece una buena solución dividir el proyecto en tres etapas y que la primera, la única que puede estar dentro de esos plazos sea la de tener un repositorio montado y disponible para toda la comunidad con la colección completa de citas cargadas. El detalle de las etapas sería el siguiente:
-
-1. Etapa I: Repositorio público disponible con la colección completa en línea
-1. Etapa II: Autenticación de usuarios (_registro_), administración de la plataforma y administración de sub-colecciones de usuarios.
-1. Etapa III: Herramientas de uso colaborativo de la plataforma + Lo que se nos fue ocurriendo y que nos de tiempo incluir.
+El objetivo del proyecto en términos de plazo es terminar este año 2020, en forma extraordinaria considerar un plazo dentro del próximo enero. El proyecto que proponemos es imposible de realizar bien en ese plazo. Pero es una buena solución dividir el proyecto en tres etapas y que la primera, la única que puede estar dentro de esos plazos sea la de tener un repositorio sólo con la información de las citas montado y disponible para toda la comunidad con la colección completa de citas cargadas.
 
 Cada una de estas etapas tienen un mes de duración, con una flexibilidad de una semana adicional para imprevistos. Semana que debe ser debidamente justificada si fuera necesario tomarla.
 
