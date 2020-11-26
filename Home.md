@@ -22,7 +22,7 @@ Ya sea si se revisa el volumen completo de una revista o se incorporan citas a t
 
 ### Control de unicidad
 
-La plataforma contará con mecanismos para el _control de unicidad_ de las citas. El candidato por excelencia para dicho propósito es el identificador _DOI_ de la publicación pero lamentablemente no está disponibles para publicaciones anteriores a su implementación. Por ello implementaremos un control adicional basado en el reconocimiento de citas idénticas utilizado la tecnología adecuada para este propósito (verificación de citas a través de la aplicación del algoritmo _SHA1_ al título de la cita).
+La plataforma contará con mecanismos para el _control de unicidad_ de las citas. El candidato por excelencia para dicho propósito es el identificador _DOI_ de la publicación, pero lamentablemente no está disponibles para publicaciones anteriores a su implementación. Por ello implementaremos un control adicional basado en el reconocimiento de citas idénticas utilizado la tecnología adecuada para este propósito (verificación de citas a través de la aplicación del algoritmo _SHA1_ al título de la cita).
 
 ### Carga inicial
 
