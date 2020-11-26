@@ -18,7 +18,7 @@ Cuando nos preguntamos ¿Por qué no es posible saber con precisión si se obtuv
 
 1. Esta versión estará abierta a la comunidad de usuarios, a través de ella podrán aportar a la colección de citas. Estos aportes será auditados por un editor (o un equipo de ellos) que verificarán el origen de la cita y su contenido antes de incorporar la cita a la colección. Esperamos potenciar esta característica en el tiempo hasta llegar a una plataforma completamente colaborativa.
 
-Ya sea si la revisión se realiza revisando completo el volumen de una revista o a través de una plataforma digital dotada de un buscador, nuestra aplicación debe contar con herramientas para el registro rápido de una publicación. El objetivo es disminuir al máximo el trabajo de _ingreso y corrección de formato_ de la información, dotando a la plataforma de herramientas del análisis y corrección de textos incorporados después de una simple acción de copias-pegar. Este proceso de revisión y carga debe quedar formalizado (registrado para cada revista) para que el estándar de actualización de la colección esté siempre visible.
+Ya sea si se revisa el volumen completo de una revista o se incorporan citas a través de una plataforma digital dotada de un buscador, nuestra aplicación debe contar con herramientas para el registro rápido de una publicación. El objetivo es disminuir al máximo el trabajo de _ingreso y corrección de formato_ de la información, dotando a la plataforma de herramientas del análisis y corrección de textos incorporados después de una simple acción de copias-pegar. Este proceso de revisión y carga debe quedar formalizado (registrado para cada revista) para que el estándar de actualización de la colección esté siempre visible.
 
 ### Control de unicidad
 
