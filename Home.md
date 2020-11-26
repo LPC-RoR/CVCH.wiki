@@ -26,7 +26,7 @@ La plataforma contará con mecanismos para el _control de unicidad_ de las citas
 
 ### Carga inicial
 
-Se construirá un proceso de _carga automática_ desde un archivo excel para facilitar el proceso de carga inicial y eliminar la posibilidad de errores debidos a un proceso de carga uno a uno. El formato ya se reviso verificando la factibilidad de este proceso.
+Se construirá un proceso de _carga automática_ desde un archivo excel para facilitar el proceso de carga inicial y eliminar la posibilidad de errores debidos a un proceso de carga uno a uno. El formato ya se revisó verificando la factibilidad de este proceso.
 
 ### Buscador
 
