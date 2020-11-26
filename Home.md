@@ -3,7 +3,7 @@
 Se trata de un proyecto que ya tuvo una exitosa versión anterior. Existe una cantidad significativa de citas ya catalogadas en formatos _excel_ y _word_ disponibles para una carga inicial, a las que periódicamente se le sumarán en el tiempo las generadas por el proceso de revisión sistemática de cientos de revistas especializadas. Los objetivos de esta segunda versión son:
 
 1. Resolver en el menor tiempo posible la disponibilidad de la colección de citas. La primera etapa del proyecto se concentra en este objetivo.
-1. Incorporar a la funcionalidad de proyecto las herramienta que permiten el mantenimiento del repositorio, especialmente el ingreso de nuevas citas. Esta incorporación debe ser realizada proporcionando herramientas para facilitar el proceso, fijando como estándar que el ingreso pueda ser realizado directamente en la plataforma sin necesitar un formato intermedio.
+1. Incorporar a la funcionalidad de la plataforma las herramienta que permiten el mantenimiento del repositorio, especialmente el ingreso de nuevas citas. Esta incorporación debe ser realizada proporcionando herramientas para facilitar el proceso, fijando como estándar que el ingreso pueda ser realizado directamente en la plataforma sin necesitar un formato intermedio.
 1. Dotar a la plataforma de aspectos de manejo de comunidades. Específicamente que los usuarios se puedan registrar y manejar una lista de citas personalizada. Sabemos lo arduo que es el trabajo de recopilación de referencia, labor que se debe realizar muchas veces partiendo desde cero.
 
 ### Proceso de Revisión de Revistas Científicas
