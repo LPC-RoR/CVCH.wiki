@@ -20,26 +20,29 @@ Cuando nos preguntamos ¿Por qué no es posible saber con precisión si se obtuv
 
 Ya sea si la revisión se realiza agotando un volumen específico de una revista o a través de una plataforma digital dotada de un buscador, nuestra aplicación debe contar con herramientas para el registro rápido de una publicación. El objetivo es disminuir al máximo el trabajo de _ingreso y corrección de formato_ de la información dotando a la plataforma de herramientas de análisis-corrección de textos incorporados después de una simple acción de copias-pegar. Este proceso de revisión y carga debe quedar formalizado (registrado para cada revista) para que el estándar de actualización de la colección esté siempre visible.
 
-### Carga inicial
-
-Se construirá un proceso de _carga automática_ desde un archivo excel para facilitar el proceso inicial y eliminar la posibilidad de errores debidos a un proceso de carga uno a uno. Si bien esta funcionalidad podría ser útil para incorporar información procesada fuera de la plataforma, es un buen objetivo a lograr que la plataforma cuente con herramientas que hagan preferible trabajar en ella que realizar procesos paralelos.
-
 ### Control de unicidad
 
-La plataforma contará con mecanismos para el _control de unicidad_ de las citas. El candidato por excelencia para dicho propósito es el identificador _DOI_ de la publicación pero lamentablemente no está disponibles para publicaciones anteriores a su implementación. Por ello implementaremos un control adicional basado en el reconocimiento de citas idénticas utilizado la tecnología adecuada para este propósito (_SHA1_).
+La plataforma contará con mecanismos para el _control de unicidad_ de las citas. El candidato por excelencia para dicho propósito es el identificador _DOI_ de la publicación pero lamentablemente no está disponibles para publicaciones anteriores a su implementación. Por ello implementaremos un control adicional basado en el reconocimiento de citas idénticas utilizado la tecnología adecuada para este propósito (verificación de citas a través de la aplicación de _SHA1_ al título de la cita).
+
+### Carga inicial
+
+Se construirá un proceso de _carga automática_ desde un archivo excel para facilitar el proceso de carga inicial y eliminar la posibilidad de errores debidos a un proceso de carga uno a uno. El formato ya se reviso verificando la factibilidad de este proceso.
 
 ### Buscador
 
-Si bien se trata de una de las herramientas más populares de internet, dada la calidad de la colección nos parece necesario evaluar y personalizar su uso con el fin de construir una estructura mixta. Es en este punto donde nos topamos con un problema recurrente en el uso de repositorios que albergan grandes cantidades de elementos: no existe un estructura que permita a un usuario particular seleccionar y poner en una lista personal lo _ya seleccionado_ y marcar lo que se reviso y no se consideró, con el propósito de que, en un posterior ejercicio de búsqueda, no tenga que _volver a procesar lo que ya procesó anteriormente._ Es en este punto donde aparece por primera vez la necesidad que que los usuarios se registren como usuarios.
+Una experiencia cotidiana frente a un repositorio de publicaciones es ejecutar una búsqueda y al presenciar el despliegue de varias páginas de resultado, enfrentarse a una revisión llena de tareas innecesarias: ignorar lo que ya se revisó alguna vez, eliminar las publicaciones que no corresponden a lo buscado, etc.
 
-### Usuarios, Equipos & Comunidad
+Si contamos con una colección que se actualiza ordenadamente la pregunta es ¿por qué no podemos heredar ese orden al usuario y permitirle construir también colecciones personales producto de un proceso de revisión ordenada? Lo primero que debemos hacer para lograr esto, es permitirles a través de la plataforma administrar listas de publicaciones las cuales se construyen producto de su trabajo de revisión de la colección. Esta característica posibilita un resultado fundamental, que al ingresar a la plataforma un usuario pueda ver en forma diferenciada las nuevas publicaciones incorporadas en forma diferenciada de lo ya revisado por él. Esta es una economía de tiempo tremenda.
 
-Dando por hecho que la plataforma contará con usuarios administradores que resolverán problemas. Nos focalizamos en este punto en dos tipos de usuarios:
+Luego, el uso de un buscador será evaluado e incorporado ahí donde complemente el valor de la colección evitando que interfiera en la relación directa del usuario con la colección.
 
-* Los que colaboran en la mejora y crecimiento de la colección
-* Los que utilizan la plataforma para como usuarios de consultas
+### Usuarios, Equipos de trabajo & Comunidad
 
-El punto anterior nos arroja luces respecto al valor de que ambos sean usuarios registrados, (lo cual no elimina la posibilidad de que se pueda visitar la plataforma como usuario anónimo). Creemos valioso que en ambos tipos de usuarios se puedan conformar _equipos de trabajo_ en torno a los cuales un grupo de usuarios comparte colecciones. En el caso de usuarios congregados para agregar citas a la colección, estas pueden ser trabajadas distribuidamente por todos alimentando una lista del grupo, la cual pasado un proceso de revisión sea integrada a la colección general. En el caso de los usuarios de consulta, imaginamos a un grupo de usuarios trabajando en torno a un subtema generando una subcolección específica. La cual puede ser privada o pública, extendiendo así su trabajo hacia la comunidad de usuarios, algunos de los cuales podrían querer participar el el tiempo en el equipo gestor.
+Esta versión del proyecto promueve en forma significativa el trabajo colaborativo. Específicamente permite que usuarios externos puedan aportar con citas y, dado que un usuario particular tiene la posibilidad de clasificar las publicaciones en carpetas personales, permite además la conformación de equipos de trabajo que realicen en forma colaborativa ese trabajo para beneficio de todos los integrantes del equipo. Esta posibilidad no sólo permite dar lugar a los proyectos con una identidad clara sino promueve el uso de la colección para procesos de clasificación más profundos, realizados en forma colaborativa por un grupo de usuarios.
+
+Respecto al manejo de usuarios anónimos, se puede puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción esta abierta para ambas opciones. Es un tema muy simple de implementar.
+
+Hay un aspecto importante. Un usuario/equipo luego de invertir tiempo en construir sub-colecciones podría hacerlas públicas, es decir que estén disponibles para cualquier otro usuario registrado. Esto nos permitiría profundizar el valor de la colección desarrollando en el tiempo temas específicos y grupos que de forma colaborativa los mantengan en el tiempo.
 
 ### Desarrollo Colaborativo
 
