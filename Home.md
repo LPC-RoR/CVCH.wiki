@@ -38,17 +38,17 @@ Luego, el uso de un buscador será evaluado e incorporado solo ahí donde comple
 
 ### Usuarios, Equipos de trabajo & Comunidad
 
-Esta versión del proyecto promueve en forma significativa el trabajo colaborativo. Específicamente permite que usuarios externos puedan aportar con citas y, dado que un usuario particular tiene la posibilidad de clasificar las publicaciones en carpetas personales, permite además la conformación de equipos de trabajo que realicen en forma colaborativa ese trabajo para beneficio de todos los integrantes del equipo. Esta posibilidad no sólo permite dar lugar a los proyectos con una identidad clara sino promueve el uso de la colección para procesos de clasificación más profundos, realizados en forma colaborativa por un grupo de usuarios.
+Esta versión del proyecto promueve en forma significativa el trabajo colaborativo. Específicamente permite que usuarios externos puedan aportar con citas y, dado que un usuario particular tiene la posibilidad de clasificar las publicaciones en carpetas personales, permite además la conformación de equipos de trabajo que realicen en forma colaborativa ese trabajo para beneficio de todos. Esta posibilidad no sólo permite incorporar proyectos con una identidad clara sino promueve el uso de la colección para procesos de clasificación más profundos, realizados en forma colaborativa por un grupo de usuarios.
 
-Respecto al manejo de usuarios anónimos, se puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción esta abierta para ambas opciones. Es un tema muy simple de implementar.
+Respecto al manejo de usuarios anónimos, se puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción esta abierta para ambas alternativas. Es un tema muy simple de implementar o modificar.
 
-Hay un aspecto importante. Un usuario/equipo luego de invertir tiempo en construir sub-colecciones podría hacerlas públicas, es decir que estén disponibles para cualquier otro usuario registrado. Esto nos permitiría profundizar el valor de la colección desarrollando en el tiempo temas específicos y grupos que de forma colaborativa los mantengan en el tiempo.
+Hay un aspecto importante. Un usuario/equipo luego de invertir tiempo en construir sub-colecciones podría hacerlas públicas, es decir hacerlas disponibles para cualquier otro usuario registrado. Esto nos permitiría profundizar el valor de la colección desarrollando en el tiempo temas específicos y grupos que de forma colaborativa los mantengan actualizados.
 
-### Desarrollo Colaborativo
+### Desarrollo Colaborativo de la aplicación
 
-Las aplicaciones exitosas son las que se usan activamente. Y esto se logra sólo con revisiones sistemáticas y correcciones durante el proceso de fabricación de la plataforma. La experiencia de usuario, la adaptabilidad de la aplicación a dispositivos móviles, etc. Son aspectos fundamentales de éxito. El proyecto debe por lo tanto estar disponible en todas sus etapas para su revisión y mejora. Para ello proponemos dos medidas:
+Las aplicaciones exitosas son las que se usan activamente. Y esto se logra sólo con revisiones sistemáticas y correcciones durante el proceso de fabricación de la plataforma. La experiencia de usuario, la adaptabilidad de la aplicación a dispositivos móviles, etc. Son aspectos fundamentales de éxito. El proyecto debe por lo tanto estar disponible en todas sus etapas para su revisión y mejora. Para ello proponemos lo siguiente:
 
-* Poner toda la información del proyecto en un repositorio GitHub para que esté disponible para todos los participantes del proyecto.
+* Poner toda la información del proyecto en un repositorio GitHub publico para que esté disponible para todos los participantes del proyecto.
 * Como primer hito del proyecto levantar un servidor donde alojar la aplicación para que la última versión esté siempre disponible para su revisión.
 * Reuniones periódicas de evaluación
 
@@ -80,7 +80,7 @@ Hitos de la etapa
 
 ### Plazos
 
-El objetivo del proyecto en términos de plazo es terminar este año 2020, en forma extraordinaria considerar un plazo dentro del próximo enero. El proyecto que proponemos es imposible de realizar bien en ese plazo. Pero es una buena solución dividir el proyecto en tres etapas y que la primera, la única que puede estar dentro de esos plazos sea la de tener un repositorio sólo con la información de las citas montado y disponible para toda la comunidad con la colección completa de citas cargadas.
+El plazo original era terminar este año 2020, y en forma extraordinaria considerar un plazo dentro del próximo enero. El proyecto que proponemos es imposible de realizar en este plazo. Pero una buena solución es dividir el proyecto en tres etapas y que la primera, la única que puede estar dentro de esos plazos sea la de tener un repositorio sólo con la información de las citas montado y disponible para toda la comunidad con la colección completa de citas cargadas.
 
 Cada una de estas etapas tienen un mes de duración, con una flexibilidad de una semana adicional para imprevistos. Semana que debe ser debidamente justificada si fuera necesario tomarla.
 
