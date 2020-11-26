@@ -40,7 +40,7 @@ Luego, el uso de un buscador será evaluado e incorporado solo ahí donde comple
 
 Esta versión del proyecto promueve en forma significativa el trabajo colaborativo. Específicamente permite que usuarios externos puedan aportar con citas y, dado que un usuario particular tiene la posibilidad de clasificar las publicaciones en carpetas personales, permite además la conformación de equipos de trabajo que realicen en forma colaborativa ese trabajo para beneficio de todos. Esta posibilidad no sólo permite incorporar proyectos con una identidad clara sino promueve el uso de la colección para procesos de clasificación más profundos, realizados en forma colaborativa por un grupo de usuarios.
 
-Respecto al manejo de usuarios anónimos, se puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción esta abierta para ambas alternativas. Es un tema muy simple de implementar o modificar.
+Respecto al manejo de usuarios anónimos, se puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción está abierta para ambas alternativas. Es un tema muy simple de implementar o modificar.
 
 Hay un aspecto importante. Un usuario/equipo luego de invertir tiempo en construir sub-colecciones podría hacerlas públicas, es decir hacerlas disponibles para cualquier otro usuario registrado. Esto nos permitiría profundizar el valor de la colección desarrollando en el tiempo temas específicos y grupos que de forma colaborativa los mantengan actualizados.
 
