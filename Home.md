@@ -88,7 +88,13 @@ Hablamos entonces de un proyecto de 3 meses de duración, que podría tener una 
 
 ### Valor del proyecto y costos complementarios
 
-1. El primer costo a considerar es contar con un hosting donde almacenar el repositorio. Este servicio puede ser contratado directamente por ustedes o a través de nuestra empresa. Yo recomiendo un hosting de Google y contratar el servicio de datos con ellos mismos. La razón de esto es asegurarnos de las aspectos de seguridad y estar preparados para el crecimiento sin que el costo de ellos corra por nuestra cuenta.
+* Costos Complementarios 
+_Corren por cuenta del cliente y no están considerados en los valores de esta cotización._
+
+1. El primer costo a considerar es contar con un hosting donde almacenar el repositorio. Este servicio puede ser contratado directamente por ustedes o a través de nuestra empresa. Yo recomiendo un hosting de Google y contratar el servicio de datos con ellos mismos. La razón de esto es asegurarnos de las aspectos de seguridad y estar preparados para el crecimiento sin que el costo de ellos corra por nuestra cuenta. Este es el primer costo del proyecto, la implementación del servidor es la primera tarea de la primera etapa.
 1. Dominio de internet: debe ser comprado por quien corresponda en nic.cl, recordar que los dominios tienen dueños!
-1. El valor del proyecto es de $ 3.000.000.- Un millón por etapa. Las semanas adicionales se cobrarán en proporción al mes SOLO si utilizan para incorporar funcionalidades nuevas no consideradas en esta propuesta aprobadas por ustedes.
-1. Recomiendo considerar gastos para promover el lanzamiento del proyecto en sus distintas etapas. Los montos y la pertinencia de este es completamente de ustedes pero en términos técnicos es importante recibir usuarios en las primeras semanas de uso para poder evaluar aspectos de carga y detectar los errores que burlaron todas nuestras pruebas.
+1. Recomiendo considerar gastos para promover el lanzamiento del proyecto una vez terminadas todas sus etapas. Los montos y la pertinencia de este es completamente suya, pero en términos técnicos es importante recibir usuarios en las primeras semanas de uso para poder evaluar aspectos de carga y detectar los errores que burlaron todas nuestras pruebas.
+
+* Valor del Desarrollo de la Aplicación
+
+El valor del proyecto es de $ 3.000.000.- Un millón por etapa. Las semanas adicionales se cobrarán en proporción al mes SOLO si utilizan para incorporar funcionalidades nuevas no consideradas en esta propuesta aprobadas por ustedes. _(Valor no consideran impuestos)_
