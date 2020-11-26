@@ -56,27 +56,27 @@ Las aplicaciones exitosas son las que se usan activamente. Y esto se logra sólo
 
 Proponemos realizar el proyecto en tres etapas: cada una de ellas de un mes de duración, dejando una semana adicional para la solución de problemas que requirieran especial atención pudiendo llegar a un plazo máximo de tres meses y tres semanas. El detalle de las etapas es el siguiente:
 
-### Primera Etapa : Repositorio público disponible con la colección completa en línea
+### Primera Etapa: Repositorio público disponible con la colección completa en línea
 
 Hitos de la etapa
 
-1. Disponibilidad de un servidor de datos par alojar el repositorio referenciado a través de un dominio específico.
+1. Disponibilidad de un servidor de datos para alojar el repositorio disponible para revisión en todas sus etapas. Idealmente usando un dominio específico.
 1. Cargar la colección de Citas actual a una base de datos mediante un proceso de carga automática.
 1. Desarrollar una primera versión de la plataforma que despliegue la colección de citas en internet.
 
-### Segunda Etapa : Administración de la plataforma
+### Segunda Etapa: Administración de la plataforma
 
 Hitos de la etapa
 
 1. Habilitar el registro de usuarios de administración 
-1. Habilitar el ambiente y funcionalidades necesarios para la administración de la plataforma, específicamente los procesos de carga y la mediación para recibir contribuciones externas de citas, además de la administración de usuarios.
+1. 2.	Habilitar el ambiente y funcionalidades necesarios para la administración de la plataforma, específicamente los procesos de carga y la mediación para recibir contribuciones externas de citas además de la administración de usuarios.
 
 ### Tercera Etapa : Herramienta para el usuario y equipos de trabajo
 
 1. Habilitar el registro de usuarios externos.
 1. Habilitar la creación de listas de citas personalizadas.
 1. Habilitar la constitución de grupos de trabajo.
-1. Habilitar la creación de listas públicas construidas por equipos de trabajo.
+1. Habilitar la creación de listas públicas/privadas construidas por equipos de trabajo.
 
 ### Plazos
 
