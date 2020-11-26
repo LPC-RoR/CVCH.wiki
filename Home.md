@@ -1,6 +1,6 @@
 ## Repositorio de Citas de Vertebrados Chilenos
 
-Se trata de un proyecto que ya tuvo una exitosa versión anterior. Existe una cantidad significativa de citas ya catalogadas en formatos _excel_ y _word_ disponibles para una carga inicial, a las que periódicamente se le sumarán en el tiempo las generadas por el proceso de revisión sistemática de cientos de revistas especializadas. Los objetivos de esta segunda versión son:
+Se trata de un proyecto exitoso en su versión anterior. De ese primer proyecto se hereda una cantidad significativa de citas ya catalogadas en formatos _excel_ y _word_ disponibles para una carga inicial, las que periódicamente se incrementarán mediante la revisión sistemática de cientos de revistas especializadas. Los objetivos de esta segunda versión son:
 
 1. Resolver en el menor tiempo posible la disponibilidad de la colección de citas. La primera etapa del proyecto se concentra en este objetivo.
 1. Incorporar a la funcionalidad de la plataforma las herramientas que permiten el mantenimiento del repositorio, especialmente el ingreso de nuevas citas. Estas herramientas deben simplificar el proceso, fijando como estándar que el ingreso pueda ser realizado directamente en la plataforma sin necesitar un formato intermedio.
