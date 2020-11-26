@@ -8,21 +8,21 @@ Se trata de un proyecto que ya tuvo una exitosa versión anterior. Existe una ca
 
 ### Proceso de Revisión de Revistas Científicas
 
-Cuando nos preguntamos ¿Por qué no es posible saber con precisión si se obtuvo el total de publicaciones que requiere una revisión exhaustiva? la respuesta es: porque entre el usuario y la colección de datos hay un buscador. Sí, la herramienta que nos facilita consultar grandes volúmenes de datos a la vez nos impide obtener colecciones de datos bien definidas. Este proyecto tiene una gran ventaja es este punto en particular. No sólo se trata de colecciones de citas clasificadas ya por temas específicos. Es una colección que se ha alimentado por una revisión sistemática y ordenada de una colección específica de revistas. Es decir, un usuario que accede a la colección puede saber con precisión cuantas revistas han sido revisadas para construir esta colección y que tan actualizada (hasta que volumen/fecha) está la revisión de una revista en particular. Esto es de gran valor par el usuario y por ello es fundamental que dicho proceso esté disponible como funcionalidad y como información.
+Cuando nos preguntamos ¿Por qué no es posible saber con precisión si se obtuvo el total de publicaciones que requiere una revisión exhaustiva? la respuesta es: porque entre el usuario y la colección de datos hay un buscador. Sí, la herramienta que nos facilita consultar grandes volúmenes de datos a la vez nos impide obtener colecciones de datos bien definidas. Este proyecto tiene una gran ventaja en este punto en particular. No sólo se trata de colecciones de citas clasificadas ya por temas específicos. Es una colección que se ha alimentado por una revisión sistemática y ordenada de una colección específica de revistas. Es decir, un usuario que accede a la colección puede saber con precisión cuantas revistas han sido revisadas para construir esta colección y que tan actualizada (hasta que volumen/fecha) está la revisión de una revista en particular. Esto es de gran valor par el usuario y por ello es fundamental que dicho proceso esté disponible como funcionalidad y como información.
 
-1. En consecuencia, nuestra propuesta de repositorio consta de un registro de revistas, registro en el que cada revista mantiene en el tiempo información de su proceso de revisión. Volumen revisado, fecha de publicación del volumen, y toda la información que sea importante para caracterizar el estándar de actualización actual de la colección de citas.
+1. En consecuencia, nuestra propuesta de repositorio consta de un registro de revistas, registro en el que cada revista mantiene en el tiempo información de su proceso de revisión. Volumen revisado, fecha de publicación del volumen, y toda la información que sea importante para caracterizar el estándar de actual de la colección de citas.
 
 1. Adicionalmente incorporaremos un conjunto de herramientas que faciliten el proceso de revisión, poniendo como estándar que el proceso pueda ser realizado directamente en el repositorio evitando el uso de un formato intermedio.
 
 1. En el caso específico de revistas cuya revisión sea realice a través de una plataforma con buscador, registrar los eventos de actualización y de ser necesario explicitar el formato de búsqueda usado.
 
-1. Esta versión estará abierta a la comunidad de usuarios, por ello consideramos la posibilidad de que usuarios de la plataforma puedan aportar a la colección de citas. Esta característica será auditada por uno editor (o un equipo de ellos) que verificarán el origen de la cita y la información de la misma antes de incorporarla a la colección. Esperamos potenciar esta característica en el tiempo para migrar a una plataforma colaborativa.
+1. Esta versión estará abierta a la comunidad de usuarios, por ello consideramos la posibilidad de que usuarios de la plataforma puedan aportar a la colección de citas. Esta característica será auditada por uno editor (o un equipo de ellos) que verificarán el origen de la cita y la información de la misma antes de incorporarla a la colección. Esperamos potenciar esta característica en el tiempo para migrar a una plataforma completamente colaborativa.
 
 Ya sea si la revisión se realiza agotando un volumen específico de una revista o a través de una plataforma digital dotada de un buscador, nuestra aplicación debe contar con herramientas para el registro rápido de una publicación. El objetivo es disminuir al máximo el trabajo de _ingreso y corrección de formato_ de la información dotando a la plataforma de herramientas de análisis-corrección de textos incorporados después de una simple acción de copias-pegar. Este proceso de revisión y carga debe quedar formalizado (registrado para cada revista) para que el estándar de actualización de la colección esté siempre visible.
 
 ### Control de unicidad
 
-La plataforma contará con mecanismos para el _control de unicidad_ de las citas. El candidato por excelencia para dicho propósito es el identificador _DOI_ de la publicación pero lamentablemente no está disponibles para publicaciones anteriores a su implementación. Por ello implementaremos un control adicional basado en el reconocimiento de citas idénticas utilizado la tecnología adecuada para este propósito (verificación de citas a través de la aplicación de _SHA1_ al título de la cita).
+La plataforma contará con mecanismos para el _control de unicidad_ de las citas. El candidato por excelencia para dicho propósito es el identificador _DOI_ de la publicación pero lamentablemente no está disponibles para publicaciones anteriores a su implementación. Por ello implementaremos un control adicional basado en el reconocimiento de citas idénticas utilizado la tecnología adecuada para este propósito (verificación de citas a través de la aplicación del algoritmo _SHA1_ al título de la cita).
 
 ### Carga inicial
 
@@ -30,27 +30,31 @@ Se construirá un proceso de _carga automática_ desde un archivo excel para fac
 
 ### Buscador
 
-Una experiencia cotidiana frente a un repositorio de publicaciones es ejecutar una búsqueda y al presenciar el despliegue de varias páginas de resultado, enfrentarse a una revisión llena de tareas innecesarias: ignorar lo que ya se revisó alguna vez, eliminar las publicaciones que no corresponden a lo buscado, etc.
+Una experiencia cotidiana frente a un repositorio de publicaciones es ejecutar una búsqueda y al presenciar el despliegue de varias páginas de resultados, enfrentarse a una revisión llena de tareas innecesarias: ignorar lo que ya se revisó alguna vez, eliminar las publicaciones que no corresponden a lo buscado, etc.
 
-Si contamos con una colección que se actualiza ordenadamente la pregunta es ¿por qué no podemos heredar ese orden al usuario y permitirle construir también colecciones personales producto de un proceso de revisión ordenada? Lo primero que debemos hacer para lograr esto, es permitirles a través de la plataforma administrar listas de publicaciones las cuales se construyen producto de su trabajo de revisión de la colección. Esta característica posibilita un resultado fundamental, que al ingresar a la plataforma un usuario pueda ver en forma diferenciada las nuevas publicaciones incorporadas en forma diferenciada de lo ya revisado por él. Esta es una economía de tiempo tremenda.
+Si contamos con una colección que se actualiza ordenadamente la pregunta es ¿por qué no podemos heredar ese orden al usuario y permitirle construir también colecciones personales producto de un proceso de revisión ordenada? Lo primero que debemos hacer para lograr esto, es permitirles a través de la plataforma administrar listas de publicaciones las cuales se construyen producto de su trabajo de revisión de la colección. Esta característica posibilita un resultado fundamental, que al ingresar a la plataforma un usuario pueda ver en forma diferenciada las nuevas publicaciones incorporadas a las publicaciones aún no revisadas por él. Esta es una economía de tiempo tremenda.
 
-Luego, el uso de un buscador será evaluado e incorporado ahí donde complemente el valor de la colección evitando que interfiera en la relación directa del usuario con la colección.
+Luego, el uso de un buscador será evaluado e incorporado solo ahí donde complemente el valor de la colección evitando que interfiera en la relación directa del usuario con la misma.
 
 ### Usuarios, Equipos de trabajo & Comunidad
 
 Esta versión del proyecto promueve en forma significativa el trabajo colaborativo. Específicamente permite que usuarios externos puedan aportar con citas y, dado que un usuario particular tiene la posibilidad de clasificar las publicaciones en carpetas personales, permite además la conformación de equipos de trabajo que realicen en forma colaborativa ese trabajo para beneficio de todos los integrantes del equipo. Esta posibilidad no sólo permite dar lugar a los proyectos con una identidad clara sino promueve el uso de la colección para procesos de clasificación más profundos, realizados en forma colaborativa por un grupo de usuarios.
 
-Respecto al manejo de usuarios anónimos, se puede puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción esta abierta para ambas opciones. Es un tema muy simple de implementar.
+Respecto al manejo de usuarios anónimos, se puede o no dar acceso a la colección a un usuario que sólo visita el sitio. Si bien los repositorios especializados hoy día favorecen el acceso exclusivo (sólo usuarios registrados), la opción esta abierta para ambas opciones. Es un tema muy simple de implementar.
 
 Hay un aspecto importante. Un usuario/equipo luego de invertir tiempo en construir sub-colecciones podría hacerlas públicas, es decir que estén disponibles para cualquier otro usuario registrado. Esto nos permitiría profundizar el valor de la colección desarrollando en el tiempo temas específicos y grupos que de forma colaborativa los mantengan en el tiempo.
 
 ### Desarrollo Colaborativo
 
-Las aplicaciones exitosas son las que se usan. Y esto se logra sólo con revisiones sistemáticas y correcciones durante el proceso de fabricación de la plataforma. La experiencia de usuario, la adaptabilidad de la aplicación a dispositivos móviles, etc. Son aspectos fundamentales de éxito. El proyecto debe por lo tanto estar disponible en todas sus etapas para su revisión y mejora. Para ello proponemos dos medidas:
+Las aplicaciones exitosas son las que se usan activamente. Y esto se logra sólo con revisiones sistemáticas y correcciones durante el proceso de fabricación de la plataforma. La experiencia de usuario, la adaptabilidad de la aplicación a dispositivos móviles, etc. Son aspectos fundamentales de éxito. El proyecto debe por lo tanto estar disponible en todas sus etapas para su revisión y mejora. Para ello proponemos dos medidas:
 
 * Poner toda la información del proyecto en un repositorio GitHub para que esté disponible para todos los participantes del proyecto.
 * Como primer hito del proyecto levantar un servidor donde alojar la aplicación para que la última versión esté siempre disponible para su revisión.
 * Reuniones periódicas de evaluación
+
+### Etapas del Proyecto
+
+
 
 ### Plazos
 
