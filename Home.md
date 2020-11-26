@@ -4,7 +4,7 @@ Se trata de un proyecto que ya tuvo una exitosa versión anterior. Existe una ca
 
 1. Resolver en el menor tiempo posible la disponibilidad de la colección de citas. La primera etapa del proyecto se concentra en este objetivo.
 1. Incorporar a la funcionalidad de la plataforma las herramienta que permiten el mantenimiento del repositorio, especialmente el ingreso de nuevas citas. Estas herramientas deben simplificar el proceso, fijando como estándar que el ingreso pueda ser realizado directamente en la plataforma sin necesitar un formato intermedio.
-1. Dotar a la plataforma de aspectos de manejo de comunidades. Específicamente que los usuarios se puedan registrar y manejar una lista de citas personalizada. Sabemos lo arduo que es el trabajo de recopilación de referencias, labor que se debe realizar muchas veces partiendo desde cero.
+1. Incorporar funcionalidad de manejo de comunidades. Específicamente que los usuarios se puedan registrar y manejar una lista de citas personalizada. Sabemos lo arduo que es el trabajo de recopilación de referencias, labor que se debe realizar muchas veces partiendo desde cero.
 
 ### Proceso de Revisión de Revistas Científicas
 
