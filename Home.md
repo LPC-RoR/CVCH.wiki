@@ -48,7 +48,7 @@ Hay un aspecto importante. Un usuario/equipo luego de invertir tiempo en constru
 
 Las aplicaciones exitosas son las que se usan activamente. Y esto se logra sólo con revisiones sistemáticas y correcciones durante el proceso de fabricación de la plataforma. La experiencia de usuario, la adaptabilidad de la aplicación a dispositivos móviles, etc. Son aspectos fundamentales de éxito. El proyecto debe por lo tanto estar disponible en todas sus etapas para su revisión y mejora. Para ello proponemos lo siguiente:
 
-* Poner toda la información del proyecto en un repositorio GitHub publico para que esté disponible para todos los participantes del proyecto.
+* Poner toda la información del proyecto en un repositorio GitHub público para que esté disponible para todos los participantes del proyecto.
 * Como primer hito del proyecto levantar un servidor donde alojar la aplicación para que la última versión esté siempre disponible para su revisión.
 * Reuniones periódicas de evaluación
 
