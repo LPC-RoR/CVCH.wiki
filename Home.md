@@ -14,7 +14,7 @@ Cuando nos preguntamos ¿Por qué no es posible saber con precisión si se obtuv
 
 1. Incluiremos un conjunto de herramientas para facilitar el proceso de revisión, poniendo como estándar que el proceso se realice directamente en el repositorio evitando el uso de un formato intermedio.
 
-1. En el caso específico de revistas cuya revisión sea realice a través de una plataforma con buscador, registraremos los eventos de actualización y de ser necesario explicitar el formato de búsqueda usado.
+1. En el caso específico de revistas cuya revisión sea realice a través de una plataforma con buscador, registraremos los eventos de actualización y de ser necesario explicitaremos el formato de búsqueda usado.
 
 1. Esta versión estará abierta a la comunidad de usuarios, a través de ella los usuarios de la plataforma podrán aportar a la colección de citas. Esta característica será auditada por uno editor (o un equipo de ellos) que verificarán el origen de la cita y su contenido antes de incorporarla a la colección. Esperamos potenciar esta característica en el tiempo hasta llegar a una plataforma completamente colaborativa.
 
