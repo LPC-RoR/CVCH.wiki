@@ -12,7 +12,7 @@ Cuando nos preguntamos ¿Por qué no es posible saber con precisión si se obtuv
 
 1. Incluir un registro de revistas, registro en el que cada revista genera en el tiempo información de su proceso de revisión: volumen revisado, fecha de publicación del volumen, y toda la información que sea importante para mostrar con claridad el estándar de actualización de la colección de citas.
 
-1. Adicionalmente incluiremos un conjunto de herramientas para facilitar el proceso de revisión, poniendo como estándar que el proceso se realice directamente en el repositorio evitando el uso de un formato intermedio.
+1. Incluiremos un conjunto de herramientas para facilitar el proceso de revisión, poniendo como estándar que el proceso se realice directamente en el repositorio evitando el uso de un formato intermedio.
 
 1. En el caso específico de revistas cuya revisión sea realice a través de una plataforma con buscador, registraremos los eventos de actualización y de ser necesario explicitar el formato de búsqueda usado.
 
