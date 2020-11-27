@@ -97,4 +97,4 @@ _Corren por cuenta del cliente y no están considerados en los valores de esta c
 
 * Valor del Desarrollo de la Aplicación
 
-El valor del proyecto es de $ 3.000.000.- Un millón por etapa. Las semanas adicionales se cobrarán en proporción al mes SOLO si utilizan para incorporar funcionalidades nuevas no consideradas en esta propuesta aprobadas por ustedes. _(Valor no consideran impuestos)_
+El valor del proyecto es de $ 3.000.000.- Un millón por etapa. Las semanas adicionales se cobrarán en proporción al mes SOLO si utilizan para incorporar funcionalidades nuevas no consideradas en esta propuesta aprobadas por ustedes. _(Valor no considera impuestos)_
