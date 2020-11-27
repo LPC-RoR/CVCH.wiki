@@ -9,7 +9,7 @@ $ rails g scaffold Publicacion unique_id:string:index origen:string:index title:
 $ rails g scaffold Equipo equipo:string:index sha1:string:index administrador_id:integer:index
 $ rails g scaffold Integrante investigador_id:integer:index equipo_id:integer:index
 $ rails g scaffold Carpeta carpeta:string:index investigador_id:integer:index equipo_id:integer:index
-$ rails g scaffold Clasificacion carpeta_id:integer:index publicacion_id:integer:index
+$ rails g scaffold Clasificacion carpeta_id:integer:index publicacion_id:integer:index coleccion_id:integer:index paper_id:integer:index
 $ rails g scaffold Autor investigador_id:integer:index publicacion_id:integer:index
 $ rails g scaffold Carga archivo nota estado investigador_id:integer:index
 $ rails g scaffold Proceso carga_id:integer:index publicacion_id:integer:index
