@@ -91,9 +91,9 @@ Hablamos entonces de un proyecto de 3 meses de duración, que podría tener una 
 * Costos Complementarios 
 _Corren por cuenta del cliente y no están considerados en los valores de esta cotización._
 
-1. El primer costo a considerar es contar con un hosting donde almacenar el repositorio. Este servicio puede ser contratado directamente por ustedes o a través de nuestra empresa. Yo recomiendo un hosting de Google y contratar el servicio de datos con ellos mismos. La razón de esto es asegurarnos de las aspectos de seguridad y estar preparados para el crecimiento sin que el costo de ellos corra por nuestra cuenta. Este es el primer costo del proyecto, la implementación del servidor es la primera tarea de la primera etapa.
-1. Dominio de internet: debe ser comprado por quien corresponda en nic.cl, recordar que los dominios tienen dueños!
-1. Recomiendo considerar gastos para promover el lanzamiento del proyecto una vez terminadas todas sus etapas. Los montos y la pertinencia de este es completamente suya, pero en términos técnicos es importante recibir usuarios en las primeras semanas de uso para poder evaluar aspectos de carga y detectar los errores que burlaron todas nuestras pruebas.
+1. El primer costo será contar con un hosting donde desplegar el repositorio. Este servicio puede ser contratado directamente por el cliente o a través de nuestra empresa. Yo recomiendo un hosting de Google y contratar también con ellos el servicio de datos. La razón de esto es asegurarnos de los aspectos de seguridad y estar preparados para el crecimiento sin que el costo de ellos corra por nuestra cuenta. Este es el primer costo del proyecto, la implementación del servidor es la primera tarea de todo el proyecto.
+1. Dominio de internet: el dominio debe ser comprado por quien será el propietario del dominio en nic.cl.
+1. 3.	Recomiendo considerar gastos para promover el lanzamiento del proyecto una vez terminadas todas sus etapas. Los montos y la pertinencia de este gasto es del cliente, pero en términos técnicos es importante recibir usuarios en las primeras semanas de uso para poder evaluar aspectos de carga y detectar los errores que burlaron todas nuestras pruebas.
 
 * Valor del Desarrollo de la Aplicación
 
