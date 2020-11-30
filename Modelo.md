@@ -16,4 +16,6 @@ $ rails g scaffold Proceso carga_id:integer:index publicacion_id:integer:index
 $ rails g scaffold Evaluacion aspecto:string:index evaluacion publicacion_id:integer:index investigador_id:integer:index
 $ rails g scaffold Coleccion coleccion:string:index
 $ rails g scaffold Recurso --skip-migration
+$ rails g scaffold Configuracion --skip-migration
+$ rails g scaffold Revision --skip-migration
 ```
