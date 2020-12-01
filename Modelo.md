@@ -18,4 +18,5 @@ $ rails g scaffold Coleccion coleccion:string:index
 $ rails g scaffold Recurso --skip-migration
 $ rails g scaffold Configuracion --skip-migration
 $ rails g scaffold Revision --skip-migration
+$ rails g scaffold Contribucion --skip-migration
 ```
