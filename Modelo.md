@@ -19,5 +19,5 @@ $ rails g scaffold Recurso --skip-migration
 $ rails g scaffold Configuracion --skip-migration
 $ rails g scaffold Revision --skip-migration
 $ rails g scaffold Contribucion --skip-migration
-$ rails g scaffold Coleccion --skip-migration
+$ rails g scaffold Vista --skip-migration
 ```
